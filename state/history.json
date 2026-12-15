@@ -675,5 +675,22 @@
       "instagram": "18134330014691201",
       "facebook": "1891092908742290"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "fact": "breakup-forecast",
+    "format": "try-this",
+    "scene": "park",
+    "voice": "cast",
+    "title": "How much would a breakup hurt?",
+    "duration": 25.5,
+    "music": "01-rhodes.mp3",
+    "hook": "Would a breakup hurt more than you think?",
+    "question": "Do you worry about breaking up?",
+    "posted": {
+      "youtube": "fRSvQUnj6fg",
+      "instagram": "18142219420629154",
+      "facebook": "2238864043701904"
+    }
   }
 ]
